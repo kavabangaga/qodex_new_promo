@@ -62,15 +62,17 @@ export const PRODUCT_DOCS: ProductDocs[] = [
     docs: [{ title: 'Tracker', file: 'tracker.pdf', kind: 'Презентация' }],
   },
   {
-    // с лендинга romoney.qodex.tech: документация ПО (страница /docs и четыре PDF) и презентация;
-    // «Кодекс Ро-бот» — официальное название программы в документах, продукт на сайте — РО-БОТ
+    // документация ПО (страница), руководства для сотрудника регионального оператора (заказчик, 30.11.2026), описание
+    // жизненного цикла и презентация с лендинга romoney.qodex.tech; «Кодекс Ро-бот» — официальное название программы
+    // в документах, продукт на сайте — РО-БОТ. Прежние PDF (funkcionalnye-harakteristiki, instrukciya-po-ustanovke,
+    // rukovodstvo-polzovatelya) описывают старую версию продукта: в списке их нет, файлы доступны по своим адресам
     product: 'robot',
     id: 'dokumenty-robot',
     docs: [
       { title: 'Документация ПО «Кодекс Ро-бот»', page: '/documents/ro-bot/' },
-      { title: 'Описание функциональных характеристик ПО «Кодекс Ро-бот»', file: 'ro-bot/funkcionalnye-harakteristiki.pdf' },
-      { title: 'Инструкция по установке ПО «Кодекс Ро-бот»', file: 'ro-bot/instrukciya-po-ustanovke.pdf' },
-      { title: 'Руководство пользователя ПО «Кодекс Ро-бот»', file: 'ro-bot/rukovodstvo-polzovatelya.pdf' },
+      { title: '«ГИС ЖКХ»: руководство для сотрудника регионального оператора', file: 'ro-bot/gis-zhkh-guide.pdf' },
+      { title: '«Жильё»: руководство для сотрудника регионального оператора', file: 'ro-bot/zhilyo-guide.pdf' },
+      { title: '«Коммерция»: руководство для сотрудника регионального оператора', file: 'ro-bot/commerce-guide.pdf' },
       {
         title: 'Описание процессов поддержания жизненного цикла ПО «Кодекс Ро-бот»',
         file: 'ro-bot/zhiznennyj-cikl-po.pdf',
