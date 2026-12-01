@@ -70,7 +70,6 @@ export const PRODUCT_DOCS: ProductDocs[] = [
       { title: 'Документация ПО «Кодекс Ро-бот»', page: '/documents/ro-bot/' },
       { title: 'Описание функциональных характеристик ПО «Кодекс Ро-бот»', file: 'ro-bot/funkcionalnye-harakteristiki.pdf' },
       { title: 'Инструкция по установке ПО «Кодекс Ро-бот»', file: 'ro-bot/instrukciya-po-ustanovke.pdf' },
-      { title: 'Руководство пользователя ПО «Кодекс Ро-бот»', file: 'ro-bot/rukovodstvo-polzovatelya.pdf' },
       // руководства по разделам программы — от заказчика 30.11.2026, названия как в самих PDF
       { title: '«ГИС ЖКХ»: руководство пользователя', file: 'ro-bot/gis-zhkh-guide.pdf' },
       { title: '«Жильё»: руководство для сотрудника регионального оператора', file: 'ro-bot/zhilyo-guide.pdf' },
